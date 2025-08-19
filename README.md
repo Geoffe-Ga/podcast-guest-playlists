@@ -23,13 +23,20 @@ It works by:
 ---
 
 ## 📦 Installation
-
+To make your own playlists
 ```bash
-git clone https://github.com/yourname/podcast-guest-playlists.git
+git clone https://github.com/Geoffe-Ga/podcast-guest-playlists.git
 cd podcast-guest-playlists
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
+```
+
+If you are doing your own development work, you can also
+```bash
+pip install -r requirements-dev.txt
+pre-commit install
+pre-commit run --all-files
 ```
 
 **Environment variables (required):**
